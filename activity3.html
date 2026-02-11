@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>REAL TIME VALITATION USING JSS..</h1>
+    <Form id="loginForm" onsubmit="validate(event)">
+        <fieldset>
+            <div>
+                <label for="Email">Email :</label>
+                <input type="Email" id="Email" name="Email">
+            </div>
+            <div>
+                <label for="Password">Password :</label>
+                <input type="Password" id="Password" name="Password" minlength="5">
+            </div>
+            <div>
+                <label for="Age">Age :</label>
+                <input type="number" id="Age" name="Age" min="5" max="40">
+            </div>
+            <button type="sumbit">Login</button>
+        </fieldset>
+    </Form>
+    <div id="message"></div>
+    <script src="script2.js"></script>
+</body>
+</html>
